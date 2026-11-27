@@ -1,105 +1,64 @@
-<div align="center">
-  <h1>Hi there, I'm Minh Quang! 👋</h1>
-  <p>
-    I'm majoring in <b>Artificial Intelligence</b> at <b>National Economics University</b> (Ha Noi, Viet Nam).<br/>
-  </p>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Nguyen Quang Minh — AI engineer and undergraduate researcher" width="100%" />
+</p>
 
-  <a href="https://www.linkedin.com/in/quang-minh-nguy%E1%BB%85n-96ba233b3/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:minhquangqu@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/MinhQuangQu">
-    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
+<p align="center">
+  <a href="mailto:minhngg.qu@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/quang-minh-nguy%E1%BB%85n-96ba233b3/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0006-1135-5861">ORCID</a>
+</p>
 
----
+### Research questions, working systems.
 
-### 👨‍💻 About Me
+I'm **Quang Minh Nguyen**, an AI undergraduate at the **National Economics University** in Hanoi. I work on multimodal and graph representation learning, and build AI systems that bring models, tools, and evidence together.
 
-- 🔭 I'm currently working on **Medical AI (Vital Signs | PulseDB | Stress Detection | Toxic Molecules)** at NEU Bio Research Team.
-- 🌱 I'm currently learning **Deep Learning, Machine Learning, NLP** and **Backend Development**.
-- 👯 I'm looking to collaborate on **Open Source AI & Web Projects**.
-- 👨‍💻 All of my projects are available at [https://github.com/MinhQuangQu](https://github.com/MinhQuangQu).
+At [NEU-Bio Research Team](https://github.com/NEU-Bio-Research-Team), I study molecular prediction, physiological time series, and reliable model evaluation. I also collaborate remotely with the **BIFI Institute, University of Zaragoza**, on molecular representation learning.
+
+- **Research:** GNNs and Transformers · multimodal learning · explainability · leakage-aware evaluation · calibration
+- **Engineering:** LLM agents and MCP tools · retrieval pipelines · model inference APIs · reproducible experiments
+- **Recognition:** Team lead, **Top 4 of 350+ teams** at Google Developer Group on Campus Hackathon Vietnam 2026
 
 ---
 
-### 🛠️ Languages and Tools
+### Selected publications
 
-**💻 Language**
+**[SMILESGNN: Interpretable Clinical Toxicity Prediction via SMILES-Graph Cross-Attention Fusion](https://doi.org/10.1109/MAPR72750.2026.11685822)**<br>
+First author · MAPR 2026, IEEE · Published · [arXiv](https://arxiv.org/abs/2609.28553)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-</div>
+**[A Leakage-Aware Multimodal Evaluation Framework for Early Intraoperative Acute Kidney Injury Prediction](https://arxiv.org/abs/2609.26848)**<br>
+First author · COMOSA 2026 · Accepted; proceedings forthcoming
 
-**🤖 ML / DL**
-
-<div align="center">
-  <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-</div>
-
-**🔧 Backend**
-
-<div align="center">
-  <img src="https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-</div>
-
-**🗂️ Framework & Tools**
-
-<div align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
-</div>
+**[Behavioral Prior Elicitation via LLM for Heterogeneous-Agent Bitcoin Flash-Crash Simulation](https://arxiv.org/abs/2611.03660)**<br>
+Co-author · COMOSA 2026 · Accepted; proceedings forthcoming
 
 ---
 
-### 📌 Featured Projects
+### Selected work
 
-#### 🔭 Top 4 Google Developers Group Hackathon 2026 Vietnam
+**[ToxAgent](https://github.com/NEU-Bio-Research-Team/tox-agent)** · Molecular AI & agentic systems<br>
+Contributed to a molecular screening and research platform, from predictor integration and FastAPI inference to MCP tools for literature retrieval and evidence synthesis.
 
-| 📊 ToxAgent |
-| :--- |
-| **Role:** GNN & LLM-based agents Framework Dev & Researcher  |
-ToxAgent - Agentic AI Framework supporting detect toxic molecules  |
-| [🔗 **View Project**](https://github.com/NEU-Bio-Research-Team/tox-agent) |
+**[SMILESGNN / XSMILES](https://github.com/nghianguyen7171/XSMILES)** · Molecular representation learning<br>
+Fuses molecular graphs and SMILES sequences with GATv2, Transformers, and cross-attention; includes experiments on toxicity prediction and model explanations.
 
-#### 🎓 Academic Research
+**[SynerT / VitalDB](https://github.com/NEU-Bio-Research-Team/Vital_sign_Dataset)** · Clinical time-series research<br>
+Developed and evaluated temporal models for early postoperative AKI risk using physiological signals and clinical features, with leakage-aware preprocessing and cross-validation.
 
-| 📊 Vital Signs Dataset | 💓 PulseDB |
-| :--- | :--- |
-| **Role:** DL Framework Dev & Researcher  |  **Role:** DL Framework Dev & Researcher
-Collecting and processing vital sign data for Medical AI research.  |  Database and analysis system for pulse and physiological signals.  
-| [🔗 **View Project**](https://github.com/NEU-Bio-Research-Team/Vital_sign_Dataset) | [🔗 **View Project**](https://github.com/NEU-Bio-Research-Team/PulseDB) |
+**[Legal AI Assistant](https://github.com/teddywristh/G1_Web_Design)** · Retrieval-augmented generation<br>
+Built a legal-document ingestion and retrieval workflow that combines vector search with structured lookup and links answers to source provisions.
 
-| 🧠 Stress Detection | 💊 XSMILES |
-| :--- | :--- |
-| **Role:** Data Engineer/ ML Dev & Researcher  |  **Role:** GNN Framework Dev & Backend Dev
-Multi-modal stress detection using physiological signals.  |  Molecular SMILES data processing for biomedical AI.  
-| [🔗 **View Project**](https://github.com/NEU-Bio-Research-Team/Stress-Team) | [🔗 **View Project**](https://github.com/nghianguyen7171/XSMILES) |
+**[DataMate Agent](https://github.com/MinhQuangQu/datamate-agent)** · Data agents & evaluation<br>
+An offline Vietnamese business-data question-answering agent with a semantic data layer, tool-based analysis, and confidence-aware abstention.
 
-#### 📚 Class Projects
-
-- Restaurant Ordering System - Full-Stack Dev - Java Project - [🔗 **View Project**](https://github.com/fda-oop-java-anhpt/ai66a-p10-restaurant-ordering-system)
-- Seizure Detection using ECoG - Data Analyst & ML/ DL Dev - Time-Series Project - [🔗 **View Project**](https://github.com/teddywristh/Seizure-Dectection-using-ECoG-)
-- AI66A Group 6 Project - Data Analyst & ML Dev - Sepsis Detection Research - [🔗 **View Project**](https://github.com/MinhQuangQu/AI66A_group_6)
-- EMS Database Project - Backend Dev - Database Project - [🔗 **View Project**](https://github.com/MinhQuangQu/ems-database-project)
-
-#### 🗂️ Others
-
-- Coding Web FDA - Database Engineer & Backend Dev - [🔗 **View Project**](https://github.com/teddywristh/Coding-Web-FDA)
-- Hybrid Rule & ML Decision System - [🔗 **View Project**](https://github.com/MinhQuangQu/hybrid-rule-ml-sys)
----
-
-**💼 Open to opportunities:** I am currently seeking **research collaborations** and **internships in AI & Data Science**.
-**📫 Contact me:** [minhngg.qu@gmail.com](mailto:minhngg.qu@gmail.com)
+More research: [Export survival modeling](https://github.com/NEU-Bio-Research-Team/SRT-survival-analysis/tree/stage2/batch1) · [PulseDB signal analysis](https://github.com/NEU-Bio-Research-Team/PulseDB)
 
 ---
 
+### Tools I work with
+
+**Modeling & data** · Python · PyTorch · PyTorch Geometric · Hugging Face Transformers · scikit-learn · RDKit · SQL<br>
+**Systems & research** · FastAPI · Docker · Git · GitHub Actions · Google ADK · Model Context Protocol
+
+---
+
+I'm open to **AI engineering internships** and **research collaborations**. If you're working on thoughtful AI for real-world problems, [let's connect](mailto:minhngg.qu@gmail.com).

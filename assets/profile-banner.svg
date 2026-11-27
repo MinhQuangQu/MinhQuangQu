@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyen Quang Minh — AI Engineer and Researcher</title>
+  <desc id="desc">A dark blue banner with an abstract molecular graph and signal waveform.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#0b172a" />
+    <g fill="none" stroke="#9bb9d7" stroke-opacity=".07" stroke-width="1">
+      <path d="M0 80H1200M0 160H1200M0 240H1200" />
+      <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320" />
+    </g>
+    <circle cx="1035" cy="-120" r="310" fill="#173d53" opacity=".24" />
+    <circle cx="1195" cy="305" r="245" fill="#283457" opacity=".24" />
+    <path d="M0 278 C245 237 464 338 719 279 S1046 241 1200 275 V320 H0Z" fill="#14253b" opacity=".55" />
+    <path d="M0 279 C245 238 464 339 719 280 S1046 242 1200 276" fill="none" stroke="#79a7c7" stroke-opacity=".16" />
+
+    <g font-family="sans-serif">
+      <rect x="64" y="57" width="8" height="8" rx="2" fill="#6ee7d8" />
+      <text x="84" y="65" fill="#8eb2c7" font-size="13" font-weight="700" letter-spacing="3">RESEARCH  /  ENGINEERING</text>
+      <text x="60" y="137" fill="#f0f7ff" font-size="49" font-weight="700" letter-spacing="1">NGUYEN QUANG MINH</text>
+      <text x="63" y="178" fill="#7fe1d5" font-size="21" font-weight="600" letter-spacing="2">AI ENGINEER &amp; RESEARCHER</text>
+      <path d="M64 204H180" stroke="#79dcd5" stroke-width="3" stroke-linecap="round" />
+      <text x="63" y="242" fill="#a9bfd0" font-size="15" letter-spacing="1">From ideas and experiments to useful AI systems.</text>
+    </g>
+
+    <g fill="none" stroke="#a4c8e2" stroke-opacity=".12">
+      <circle cx="957" cy="155" r="126" />
+      <circle cx="957" cy="155" r="101" stroke-dasharray="4 9" />
+      <circle cx="957" cy="155" r="76" />
+      <path d="M808 155H1106M957 6V304" />
+    </g>
+    <g fill="none" stroke="#79dcd5" stroke-width="2" stroke-opacity=".72">
+      <path d="M857 158L897 102L957 117L1005 74L1054 108L1074 170L1025 206L964 188L918 229L869 205Z" />
+      <path d="M897 102L918 160L957 117L1009 153L1054 108M918 160L964 188L1009 153L1025 206M957 117L964 188M1009 153L1074 170M918 160L857 158M964 188L918 229" />
+    </g>
+    <g fill="#0c1a2b" stroke="#7edfd8" stroke-width="2">
+      <circle cx="857" cy="158" r="5" /><circle cx="897" cy="102" r="6" />
+      <circle cx="957" cy="117" r="7" /><circle cx="1005" cy="74" r="5" />
+      <circle cx="1054" cy="108" r="6" /><circle cx="1074" cy="170" r="5" />
+      <circle cx="1025" cy="206" r="6" /><circle cx="964" cy="188" r="7" />
+      <circle cx="918" cy="229" r="5" /><circle cx="869" cy="205" r="5" />
+      <circle cx="918" cy="160" r="6" /><circle cx="1009" cy="153" r="6" />
+    </g>
+    <path d="M799 258H838L846 250L856 266L867 237L878 259L886 253H922" fill="none" stroke="#78d9d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".8" />
+    <g font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#9cb6c8">
+      <text x="938" y="261">GRAPH</text><text x="1007" y="261" fill="#668ba4">/</text><text x="1026" y="261">SIGNAL</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="17.5" fill="none" stroke="#8fb8ce" stroke-opacity=".2" />
+</svg>
