@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 30" role="img" aria-label="View code">
-  <rect x=".5" y=".5" width="115" height="29" rx="7" fill="#13283d" stroke="#34566a" />
-  <path d="m14 11-4 4 4 4m7-8 4 4-4 4m-2-9-3 10" fill="none" stroke="#79dcd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="34" y="19" fill="#e5f2f7" font-family="sans-serif" font-size="10.5" font-weight="700" letter-spacing=".4">VIEW CODE</text>
-</svg>
